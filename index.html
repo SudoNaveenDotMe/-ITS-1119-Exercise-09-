@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knight Rider KITT Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="title">JavaScript Knight Rider</div>
+
+    <div class="scanner-container" id="scanner">
+        <div class="light" data-index="0"></div>
+        <div class="light" data-index="1"></div>
+        <div class="light" data-index="2"></div>
+        <div class="light" data-index="3"></div>
+        <div class="light" data-index="4"></div>
+        <div class="light" data-index="5"></div>
+        <div class="light" data-index="6"></div>
+    </div>
+
+    <div class="controls">
+        <button class="btn" id="startBtn" onclick="startScanner()">Start</button>
+        <button class="btn" id="stopBtn" onclick="stopScanner()">Stop</button>
+    </div>
+
+    <div class="status" id="status">Scanner Stopped</div>
+    <script src="script.js"></script>
+</body>
+</html>
